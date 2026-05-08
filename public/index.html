@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atete Smash - Adivina el Luchador</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- SMASH BROS BACKGROUND WATERMARK -->
+    <svg class="bg-watermark" viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="45" stroke="currentColor" stroke-width="8" fill="none"/>
+        <rect x="35" y="5" width="8" height="90" fill="currentColor"/>
+        <rect x="5" y="60" width="90" height="8" fill="currentColor"/>
+    </svg>
+
+    <div id="app" class="app-container">
+        <!-- PANTALLA INICIO -->
+        <div id="view-start" class="view active">
+            <svg width="80" height="80" viewBox="0 0 100 100" class="main-logo">
+                <circle cx="50" cy="50" r="45" stroke="currentColor" stroke-width="8" fill="none"/>
+                <rect x="35" y="5" width="8" height="90" fill="currentColor"/>
+                <rect x="5" y="60" width="90" height="8" fill="currentColor"/>
+            </svg>
+            <h1 class="neon-text">Atete<span class="gold-text">Smash</span></h1>
+            <p class="subtitle">Piensa en un personaje de SmashBros e intentaré adivinarlo.</p>
+            <button id="btn-start" class="btn-glow gold">Comenzar el Viaje</button>
+        </div>
+
+        <!-- PANTALLA JUEGO (PREGUNTAS) -->
+        <div id="view-game" class="view hidden">
+            <h2 class="neon-text small">Pensando...</h2>
+            <div class="question-box">
+                <p id="question-text" class="question">¿Es un vehículo?</p>
+            </div>
+            <div class="controls">
+                <button id="btn-yes" class="btn-glow green">SÍ</button>
+                <button id="btn-no" class="btn-glow red">NO</button>
+            </div>
+        </div>
+
+        <!-- PANTALLA ADIVINACIÓN -->
+        <div id="view-guess" class="view hidden">
+            <h2 class="neon-text small gold-text">¡Lo tengo!</h2>
+            <div class="guess-card glass-panel">
+                <p>Estás pensando en...</p>
+                <h3 id="guess-text" class="neon-text">El DeLorean</h3>
+                <div class="image-wrapper">
+                    <img id="guess-image" src="" alt="Objeto adivinado">
+                </div>
+                <p class="mt-4">¿Es correcto?</p>
+            </div>
+            <div class="controls guess-controls">
+                <button id="btn-guess-yes" class="btn-glow green">¡SÍ!</button>
+                <button id="btn-guess-no" class="btn-glow red">NO</button>
+            </div>
+        </div>
+
+        <!-- PANTALLA VICTORIA BOT -->
+        <div id="view-win" class="view hidden">
+            <h1 class="neon-text gold-text">¡Gané!</h1>
+            <p>He leído tu mente una vez más.</p>
+            <button class="btn-glow gold btn-restart mt-4">Volver a Jugar</button>
+        </div>
+
+        <!-- PANTALLA APRENDIZAJE -->
+        <div id="view-learn" class="view hidden">
+            <h2 class="neon-text red-text">Me Rindo...</h2>
+            <p class="subtitle">Los videojuegos son infinitos. Ayúdame a aprender de tu gran mente gamer.</p>
+            
+            <form id="learn-form" class="glass-panel form-layout">
+                <div class="form-group">
+                    <label>¿En qué luchador o personaje estabas pensando?</label>
+                    <input type="text" id="input-object" placeholder="Ej: Zelda" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Sube una foto épica del luchador (Opcional):</label>
+                    <input type="file" id="input-image" accept="image/*" class="file-input">
+                </div>
+
+                <div class="form-group">
+                    <label>Escribe una pregunta de Sí/No que sirva para distinguir <span class="highlight" id="learn-new-obj">tu personaje</span> de <span class="highlight" id="learn-old-obj">mi suposición</span>:</label>
+                    <input type="text" id="input-question" placeholder="Ej: ¿Usa espada?" required>
+                </div>
+
+                <div class="form-group radio-group">
+                    <label>Para <span class="highlight">TU personaje</span>, la respuesta a esa pregunta es:</label>
+                    <div class="radio-options">
+                        <label><input type="radio" name="answer" value="si" required> SÍ</label>
+                        <label><input type="radio" name="answer" value="no" required> NO</label>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-glow gold mt-4" id="btn-submit-learn">Enseñar a la IA</button>
+            </form>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>

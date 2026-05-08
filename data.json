@@ -1,0 +1,671 @@
+{
+  "type": "nodo",
+  "pregunta": "¿Es un ser humano o de apariencia completamente humanoide?",
+  "si": {
+    "type": "nodo",
+    "pregunta": "¿Utiliza una espada como su arma principal de combate?",
+    "si": {
+      "type": "nodo",
+      "pregunta": "¿Pertenece originalmente a una franquicia exclusiva de Nintendo?",
+      "si": {
+        "type": "nodo",
+        "pregunta": "¿Pertenece a la saga de Fire Emblem?",
+        "si": {
+          "type": "nodo",
+          "pregunta": "¿Es un personaje de género femenino (en su apariencia predeterminada)?",
+          "si": {
+            "type": "nodo",
+            "pregunta": "¿Puede transformarse en un dragón?",
+            "si": {
+              "type": "hoja",
+              "objeto": "Corrin",
+              "imagen": "/uploads/corrin.png"
+            },
+            "no": {
+              "type": "nodo",
+              "pregunta": "¿Usa una espada que funciona como látigo?",
+              "si": {
+                "type": "hoja",
+                "objeto": "Byleth",
+                "imagen": "/uploads/byleth.png"
+              },
+              "no": {
+                "type": "nodo",
+                "pregunta": "¿Son dos personajes en un uno?",
+                "si": {
+                  "type": "hoja",
+                  "objeto": "Pyra & Mythra",
+                  "imagen": "/uploads/pyramythra.png"
+                },
+                "no": {
+                  "type": "hoja",
+                  "objeto": "Lucina",
+                  "imagen": "/uploads/lucina.png"
+                }
+              }
+            }
+          },
+          "no": {
+            "type": "nodo",
+            "pregunta": "¿Tiene el cabello de color azul?",
+            "si": {
+              "type": "nodo",
+              "pregunta": "¿Usa una espada pesada a dos manos y es muy musculoso?",
+              "si": {
+                "type": "hoja",
+                "objeto": "Ike",
+                "imagen": "/uploads/ike.png"
+              },
+              "no": {
+                "type": "nodo",
+                "pregunta": "¿Lleva una capa y es considerado el 'Rey Heroico'?",
+                "si": {
+                  "type": "hoja",
+                  "objeto": "Marth",
+                  "imagen": "/uploads/marth.png"
+                },
+                "no": {
+                  "type": "hoja",
+                  "objeto": "Chrom",
+                  "imagen": "/uploads/chrom.png"
+                }
+              }
+            },
+            "no": {
+              "type": "nodo",
+              "pregunta": "¿Usa magia de rayos y libros de hechizos además de su espada?",
+              "si": {
+                "type": "hoja",
+                "objeto": "Robin",
+                "imagen": "/uploads/robin.png"
+              },
+              "no": {
+                "type": "hoja",
+                "objeto": "Roy",
+                "imagen": "/uploads/roy.png"
+              }
+            }
+          }
+        },
+        "no": {
+          "type": "nodo",
+          "pregunta": "¿Pertenece a la saga de The Legend of Zelda?",
+          "si": {
+            "type": "nodo",
+            "pregunta": "¿Tiene un estilo artístico caricaturesco?",
+            "si": {
+              "type": "hoja",
+              "objeto": "Toon Link",
+              "imagen": "/uploads/toon_link.png"
+            },
+            "no": {
+              "type": "nodo",
+              "pregunta": "¿Usa una máscara de fiera deidad en su Smash Final?",
+              "si": {
+                "type": "hoja",
+                "objeto": "Young Link",
+                "imagen": "/uploads/young_link.png"
+              },
+              "no": {
+                "type": "hoja",
+                "objeto": "Link",
+                "imagen": "/uploads/link.png"
+              }
+            }
+          },
+          "no": {
+            "type": "nodo",
+            "pregunta": "¿Usa un arma celestial llamada Monado?",
+            "si": {
+              "type": "hoja",
+              "objeto": "Shulk",
+              "imagen": "/uploads/shulk.png"
+            },
+            "no": {
+              "type": "hoja",
+              "objeto": "Pit",
+              "imagen": "/uploads/pit.png"
+            }
+          }
+        }
+      },
+      "no": {
+        "type": "nodo",
+        "pregunta": "¿Tiene el cabello rubio o plateado?",
+        "si": {
+          "type": "nodo",
+          "pregunta": "¿Tiene una espada desproporcionadamente grande y cabello rubio puntiagudo?",
+          "si": {
+            "type": "hoja",
+            "objeto": "Cloud",
+            "imagen": "/uploads/cloud.png"
+          },
+          "no": {
+            "type": "hoja",
+            "objeto": "Sephiroth",
+            "imagen": "/uploads/sephiroth.png"
+          }
+        },
+        "no": {
+          "type": "nodo",
+          "pregunta": "¿Usa una llave espada (Keyblade)?",
+          "si": {
+            "type": "hoja",
+            "objeto": "Sora",
+            "imagen": "/uploads/sora.png"
+          },
+          "no": {
+            "type": "hoja",
+            "objeto": "Hero",
+            "imagen": "/uploads/hero.png"
+          }
+        }
+      }
+    },
+    "no": {
+      "type": "nodo",
+      "pregunta": "¿Pertenece a la franquicia de Super Mario Bros?",
+      "si": {
+        "type": "nodo",
+        "pregunta": "¿Es de la realeza (Princesa)?",
+        "si": {
+          "type": "nodo",
+          "pregunta": "¿Viste de color rosa?",
+          "si": {
+            "type": "hoja",
+            "objeto": "Peach",
+            "imagen": "/uploads/peach.png"
+          },
+          "no": {
+            "type": "hoja",
+            "objeto": "Rosalina",
+            "imagen": "/uploads/rosalina.png"
+          }
+        },
+        "no": {
+          "type": "nodo",
+          "pregunta": "¿Tiene bigote?",
+          "si": {
+            "type": "nodo",
+            "pregunta": "¿Es el protagonista principal de gorra roja?",
+            "si": {
+              "type": "hoja",
+              "objeto": "Mario",
+              "imagen": "/uploads/mario.png"
+            },
+            "no": {
+              "type": "nodo",
+              "pregunta": "¿Viste de color verde?",
+              "si": {
+                "type": "hoja",
+                "objeto": "Luigi",
+                "imagen": "/uploads/luigi.png"
+              },
+              "no": {
+                "type": "hoja",
+                "objeto": "Wario",
+                "imagen": "/uploads/wario.png"
+              }
+            }
+          },
+          "no": {
+            "type": "hoja",
+            "objeto": "Captain Toad",
+            "imagen": "/uploads/toad.png"
+          }
+        }
+      },
+      "no": {
+        "type": "nodo",
+        "pregunta": "¿Es un experto en artes marciales que pelea predominantemente cuerpo a cuerpo (sin armas ni magia)?",
+        "si": {
+          "type": "nodo",
+          "pregunta": "¿Proviene de un juego de peleas tradicional (Arcade)?",
+          "si": {
+            "type": "nodo",
+            "pregunta": "¿Viste un traje de karate tradicional (Gi)?",
+            "si": {
+              "type": "nodo",
+              "pregunta": "¿Su traje es de color blanco?",
+              "si": {
+                "type": "hoja",
+                "objeto": "Ryu",
+                "imagen": "/uploads/ryu.png"
+              },
+              "no": {
+                "type": "hoja",
+                "objeto": "Ken",
+                "imagen": "/uploads/ken.png"
+              }
+            },
+            "no": {
+              "type": "nodo",
+              "pregunta": "¿Usa una gorra roja y chaqueta?",
+              "si": {
+                "type": "hoja",
+                "objeto": "Terry",
+                "imagen": "/uploads/terry.png"
+              },
+              "no": {
+                "type": "hoja",
+                "objeto": "Kazuya",
+                "imagen": "/uploads/kazuya.png"
+              }
+            }
+          },
+          "no": {
+            "type": "nodo",
+            "pregunta": "¿Es un boxeador profesional?",
+            "si": {
+              "type": "hoja",
+              "objeto": "Little Mac",
+              "imagen": "/uploads/mac.png"
+            },
+            "no": {
+              "type": "hoja",
+              "objeto": "Captain Falcon",
+              "imagen": "/uploads/falcon.png"
+            }
+          }
+        },
+        "no": {
+          "type": "nodo",
+          "pregunta": "¿Depende de poderes psíquicos, magia o armas de fuego/tecnología avanzada?",
+          "si": {
+            "type": "nodo",
+            "pregunta": "¿Usa poderes psíquicos (PSI/PK)?",
+            "si": {
+              "type": "nodo",
+              "pregunta": "¿Lleva una gorra roja y usa un bate de béisbol?",
+              "si": {
+                "type": "hoja",
+                "objeto": "Ness",
+                "imagen": "/uploads/ness.png"
+              },
+              "no": {
+                "type": "hoja",
+                "objeto": "Lucas",
+                "imagen": "/uploads/lucas.png"
+              }
+            },
+            "no": {
+              "type": "nodo",
+              "pregunta": "¿Usa tecnología militar y armas de fuego tácticas?",
+              "si": {
+                "type": "hoja",
+                "objeto": "Snake",
+                "imagen": "/uploads/snake.png"
+              },
+              "no": {
+                "type": "nodo",
+                "pregunta": "¿Usa un traje de poder espacial y un cañón en el brazo?",
+                "si": {
+                  "type": "hoja",
+                  "objeto": "Samus",
+                  "imagen": "/uploads/samus.png"
+                },
+                "no": {
+                  "type": "nodo",
+                  "pregunta": "¿Usa pistolas en los zapatos y magia oscura (brujería)?",
+                  "si": {
+                    "type": "hoja",
+                    "objeto": "Bayonetta",
+                    "imagen": "/uploads/bayonetta.png"
+                  },
+                  "no": {
+                    "type": "hoja",
+                    "objeto": "Joker",
+                    "imagen": "/uploads/joker.png"
+                  }
+                }
+              }
+            }
+          },
+          "no": {
+            "type": "nodo",
+            "pregunta": "¿Utiliza látigos u otras reliquias para cazar vampiros?",
+            "si": {
+              "type": "hoja",
+              "objeto": "Simon",
+              "imagen": "/uploads/simon.png"
+            },
+            "no": {
+              "type": "nodo",
+              "pregunta": "¿Es un villano conocido por usar magia oscura (Trifuerza del Poder)?",
+              "si": {
+                "type": "hoja",
+                "objeto": "Ganondorf",
+                "imagen": "/uploads/ganondorf.png"
+              },
+              "no": {
+                "type": "nodo",
+                "pregunta": "¿Da consejos de salud y posturas de yoga?",
+                "si": {
+                  "type": "hoja",
+                  "objeto": "Wii Fit Trainer",
+                  "imagen": "/uploads/wiifit.png"
+                },
+                "no": {
+                  "type": "hoja",
+                  "objeto": "Zelda",
+                  "imagen": "/uploads/zelda.png"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "no": {
+    "type": "nodo",
+    "pregunta": "¿Es un Pokémon?",
+    "si": {
+      "type": "nodo",
+      "pregunta": "¿Es de tipo Eléctrico?",
+      "si": {
+        "type": "nodo",
+        "pregunta": "¿Es una etapa bebé (pre-evolución) que se hace daño con sus propios ataques?",
+        "si": {
+          "type": "hoja",
+          "objeto": "Pichu",
+          "imagen": "/uploads/pichu.png"
+        },
+        "no": {
+          "type": "hoja",
+          "objeto": "Pikachu",
+          "imagen": "/uploads/pikachu.png"
+        }
+      },
+      "no": {
+        "type": "nodo",
+        "pregunta": "¿Es de tipo Fuego?",
+        "si": {
+          "type": "nodo",
+          "pregunta": "¿Tiene alas y forma de dragón?",
+          "si": {
+            "type": "hoja",
+            "objeto": "Charizard",
+            "imagen": "/uploads/charizard.png"
+          },
+          "no": {
+            "type": "hoja",
+            "objeto": "Incineroar",
+            "imagen": "/uploads/incineroar.png"
+          }
+        },
+        "no": {
+          "type": "nodo",
+          "pregunta": "¿Es de tipo Agua?",
+          "si": {
+            "type": "nodo",
+            "pregunta": "¿Es una tortuga pequeña?",
+            "si": {
+              "type": "hoja",
+              "objeto": "Squirtle",
+              "imagen": "/uploads/squirtle.png"
+            },
+            "no": {
+              "type": "hoja",
+              "objeto": "Greninja",
+              "imagen": "/uploads/greninja.png"
+            }
+          },
+          "no": {
+            "type": "nodo",
+            "pregunta": "¿Fue creado genéticamente en un laboratorio?",
+            "si": {
+              "type": "hoja",
+              "objeto": "Mewtwo",
+              "imagen": "/uploads/mewtwo.png"
+            },
+            "no": {
+              "type": "nodo",
+              "pregunta": "¿Es de color rosa y canta para dormir a sus rivales?",
+              "si": {
+                "type": "hoja",
+                "objeto": "Jigglypuff",
+                "imagen": "/uploads/jigglypuff.png"
+              },
+              "no": {
+                "type": "hoja",
+                "objeto": "Lucario",
+                "imagen": "/uploads/lucario.png"
+              }
+            }
+          }
+        }
+      }
+    },
+    "no": {
+      "type": "nodo",
+      "pregunta": "¿Pertenece a la saga de Super Mario o Donkey Kong?",
+      "si": {
+        "type": "nodo",
+        "pregunta": "¿Es de la familia de los simios (Kongs)?",
+        "si": {
+          "type": "nodo",
+          "pregunta": "¿Lleva corbata y es el líder?",
+          "si": {
+            "type": "hoja",
+            "objeto": "Donkey Kong",
+            "imagen": "/uploads/dk.png"
+          },
+          "no": {
+            "type": "hoja",
+            "objeto": "Diddy Kong",
+            "imagen": "/uploads/diddy.png"
+          }
+        },
+        "no": {
+          "type": "nodo",
+          "pregunta": "¿Es un dinosaurio que lanza huevos?",
+          "si": {
+            "type": "hoja",
+            "objeto": "Yoshi",
+            "imagen": "/uploads/yoshi.png"
+          },
+          "no": {
+            "type": "nodo",
+            "pregunta": "¿Es el Rey de los Koopas?",
+            "si": {
+              "type": "hoja",
+              "objeto": "Bowser",
+              "imagen": "/uploads/bowser.png"
+            },
+            "no": {
+              "type": "nodo",
+              "pregunta": "¿Es un cocodrilo con una corona?",
+              "si": {
+                "type": "hoja",
+                "objeto": "King K. Rool",
+                "imagen": "/uploads/krool.png"
+              },
+              "no": {
+                "type": "nodo",
+                "pregunta": "¿Viaja en un vehículo volador redondo con cara de payaso?",
+                "si": {
+                  "type": "hoja",
+                  "objeto": "Bowser Jr.",
+                  "imagen": "/uploads/bowser_jr.png"
+                },
+                "no": {
+                  "type": "hoja",
+                  "objeto": "Piranha Plant",
+                  "imagen": "/uploads/piranha.png"
+                }
+              }
+            }
+          }
+        }
+      },
+      "no": {
+        "type": "nodo",
+        "pregunta": "¿Es un animal antropomórfico (que usa ropa, tecnología o pilota vehículos)?",
+        "si": {
+          "type": "nodo",
+          "pregunta": "¿Pertenece al equipo Star Fox?",
+          "si": {
+            "type": "nodo",
+            "pregunta": "¿Es el líder y es un zorro?",
+            "si": {
+              "type": "hoja",
+              "objeto": "Fox",
+              "imagen": "/uploads/fox.png"
+            },
+            "no": {
+              "type": "nodo",
+              "pregunta": "¿Es un ave?",
+              "si": {
+                "type": "hoja",
+                "objeto": "Falco",
+                "imagen": "/uploads/falco.png"
+              },
+              "no": {
+                "type": "hoja",
+                "objeto": "Wolf",
+                "imagen": "/uploads/wolf.png"
+              }
+            }
+          },
+          "no": {
+            "type": "nodo",
+            "pregunta": "¿Es un erizo azul extremadamente rápido?",
+            "si": {
+              "type": "hoja",
+              "objeto": "Sonic",
+              "imagen": "/uploads/sonic.png"
+            },
+            "no": {
+              "type": "nodo",
+              "pregunta": "¿Lleva a un pájaro ruidoso en su mochila?",
+              "si": {
+                "type": "hoja",
+                "objeto": "Banjo & Kazooie",
+                "imagen": "/uploads/banjo.png"
+              },
+              "no": {
+                "type": "nodo",
+                "pregunta": "¿Es un perro que se ríe acompañado de un pato?",
+                "si": {
+                  "type": "hoja",
+                  "objeto": "Duck Hunt",
+                  "imagen": "/uploads/duckhunt.png"
+                },
+                "no": {
+                  "type": "hoja",
+                  "objeto": "Isabelle",
+                  "imagen": "/uploads/isabelle.png"
+                }
+              }
+            }
+          }
+        },
+        "no": {
+          "type": "nodo",
+          "pregunta": "¿Tiene una forma predominantemente esférica o circular?",
+          "si": {
+            "type": "nodo",
+            "pregunta": "¿Pertenece a la saga de Kirby?",
+            "si": {
+              "type": "nodo",
+              "pregunta": "¿Es de color rosa y traga enemigos?",
+              "si": {
+                "type": "hoja",
+                "objeto": "Kirby",
+                "imagen": "/uploads/kirby.png"
+              },
+              "no": {
+                "type": "nodo",
+                "pregunta": "¿Usa una máscara de metal y una capa-alas?",
+                "si": {
+                  "type": "hoja",
+                  "objeto": "Meta Knight",
+                  "imagen": "/uploads/metaknight.png"
+                },
+                "no": {
+                  "type": "hoja",
+                  "objeto": "King Dedede",
+                  "imagen": "/uploads/dedede.png"
+                }
+              }
+            },
+            "no": {
+              "type": "hoja",
+              "objeto": "Pac-Man",
+              "imagen": "/uploads/pacman.png"
+            }
+          },
+          "no": {
+            "type": "nodo",
+            "pregunta": "¿Es un robot o inteligencia artificial de metal/plástico?",
+            "si": {
+              "type": "nodo",
+              "pregunta": "¿Lleva una armadura azul con un cañón en el brazo?",
+              "si": {
+                "type": "hoja",
+                "objeto": "Mega Man",
+                "imagen": "/uploads/megaman.png"
+              },
+              "no": {
+                "type": "hoja",
+                "objeto": "R.O.B.",
+                "imagen": "/uploads/rob.png"
+              }
+            },
+            "no": {
+              "type": "nodo",
+              "pregunta": "¿Es un personaje de apariencia plana (2D) o compuesto por bloques (Vóxeles)?",
+              "si": {
+                "type": "nodo",
+                "pregunta": "¿Está hecho de bloques de construcción cúbicos 3D?",
+                "si": {
+                  "type": "hoja",
+                  "objeto": "Steve",
+                  "imagen": "/uploads/steve.png"
+                },
+                "no": {
+                  "type": "hoja",
+                  "objeto": "Mr. Game & Watch",
+                  "imagen": "/uploads/gw.png"
+                }
+              },
+              "no": {
+                "type": "nodo",
+                "pregunta": "¿Es un dragón espacial morado despiadado?",
+                "si": {
+                  "type": "hoja",
+                  "objeto": "Ridley",
+                  "imagen": "/uploads/ridley.png"
+                },
+                "no": {
+                  "type": "nodo",
+                  "pregunta": "¿Es un calamar capaz de nadar en tinta?",
+                  "si": {
+                    "type": "hoja",
+                    "objeto": "Inkling",
+                    "imagen": "/uploads/inkling.png"
+                  },
+                  "no": {
+                    "type": "nodo",
+                    "pregunta": "¿Arranca pequeñas criaturas con cabeza de planta del suelo para pelear?",
+                    "si": {
+                      "type": "hoja",
+                      "objeto": "Olimar",
+                      "imagen": "/uploads/olimar.png"
+                    },
+                    "no": {
+                      "type": "hoja",
+                      "objeto": "Ice Climbers",
+                      "imagen": "/uploads/ice_climbers.png"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
